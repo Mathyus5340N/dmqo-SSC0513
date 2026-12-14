@@ -1,3 +1,5 @@
+jmp main
+
 ;xywh dos parametros da func de desenhar caixa
 x : var #1  
 y : var #1  
